@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://universitymaker.github.io/sitemap.xml
